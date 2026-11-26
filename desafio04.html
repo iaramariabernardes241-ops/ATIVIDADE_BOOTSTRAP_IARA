@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordem de Serviço | TechVale</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f5f6fa;
+        }
+
+        .navbar {
+            background: #211b35;
+        }
+
+        .btn-purple {
+            background: #6844bd;
+            color: white;
+        }
+
+        .btn-purple:hover {
+            background: #50319b;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">TechVale</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio01.html">Desafio 01</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio02.html">Desafio 02</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio03.html">Desafio 03</a></li>
+                <li class="nav-item"><a class="nav-link active" href="desafio04.html">Desafio 04</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio05.html">Desafio 05</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-9">
+
+            <div class="mb-4">
+
+                <span class="text-uppercase fw-bold"
+                    style="color:#6844bd;">
+                    TechVale Assistência
+                </span>
+
+                <h1 class="fw-bold mt-2">
+                    Solicitação de atendimento
+                </h1>
+
+                <p class="text-secondary">
+                    Preencha os dados abaixo para abrir
+                    uma ordem de serviço.
+                </p>
+
+            </div>
+
+            <form id="serviceForm"
+                class="card border-0 shadow-sm p-4 p-md-5">
+
+                <h2 class="h5 fw-bold mb-4">
+                    Dados do cliente
+                </h2>
+
+                <div class="row g-3">
+
+                    <!-- NOME -->
+                    <div class="col-md-6">
+
+                        <label for="nome" class="form-label">
+                            Nome completo
+                        </label>
+
+                        <input type="text"
+                            id="nome"
+                            class="form-control"
+                            placeholder="Digite seu nome"
+                            required>
+
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="col-md-6">
+
+                        <label for="email" class="form-label">
+                            E-mail
+                        </label>
+
+                        <input type="email"
+                            id="email"
+                            class="form-control"
+                            placeholder="voce@email.com"
+                            required>
+
+                    </div>
+
+                    <!-- TELEFONE -->
+                    <div class="col-md-6">
+
+                        <label for="telefone" class="form-label">
+                            WhatsApp
+                        </label>
+
+                        <div class="input-group">
+
+                            <span class="input-group-text">
+                                +55
+                            </span>
+
+                            <input type="tel"
+                                id="telefone"
+                                class="form-control"
+                                placeholder="(41) 99999-9999"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- EQUIPAMENTO -->
+                    <div class="col-md-6">
+
+                        <label for="equipamento" class="form-label">
+                            Equipamento
+                        </label>
+
+                        <input type="text"
+                            id="equipamento"
+                            class="form-control"
+                            placeholder="Ex.: Notebook Dell"
+                            required>
+
+                    </div>
+
+                    <!-- SERVIÇO -->
+                    <div class="col-12">
+
+                        <label for="servico" class="form-label">
+                            Tipo de serviço
+                        </label>
+
+                        <select id="servico"
+                            class="form-select"
+                            required>
+
+                            <option value="" selected disabled>
+                                Selecione uma opção
+                            </option>
+
+                            <option>Diagnóstico</option>
+                            <option>Formatação</option>
+                            <option>Troca de peça</option>
+                            <option>Limpeza e manutenção</option>
+                            <option>Instalação de programas</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- OBSERVAÇÕES -->
+                    <div class="col-12">
+
+                        <label for="observacoes" class="form-label">
+                            Descreva o problema
+                        </label>
+
+                        <textarea id="observacoes"
+                            class="form-control"
+                            rows="4"
+                            placeholder="Conte o que está acontecendo com o equipamento..."
+                            required></textarea>
+
+                    </div>
+
+                    <!-- CHECKBOX -->
+                    <div class="col-12">
+
+                        <div class="form-check">
+
+                            <input type="checkbox"
+                                id="termos"
+                                class="form-check-input"
+                                required>
+
+                            <label for="termos" class="form-check-label">
+                                Confirmo que as informações estão corretas
+                                e estou ciente de que a equipe entrará em contato.
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BOTÃO -->
+                    <div class="col-12">
+
+                        <button type="submit"
+                            class="btn btn-purple btn-lg w-100">
+                            Enviar solicitação
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div id="mensagem"
+                    class="alert alert-success mt-3 d-none"
+                    role="status">
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</main>
+
+<script>
+
+document.getElementById("serviceForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const nome = document.getElementById("nome").value;
+
+    const mensagem = document.getElementById("mensagem");
+
+    mensagem.textContent =
+        "Solicitação registrada com sucesso, " + nome +
+        "! Esta é uma demonstração acadêmica.";
+
+    mensagem.classList.remove("d-none");
+
+    this.reset();
+
+});
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
